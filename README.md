@@ -38,11 +38,6 @@ Through this project, I learned how to:
 
 ---
 
-## 👩‍💻 Author
-
-**Tuba Mariyam**
-*Data Analyst*
-Marudhar Kesari Jain College for Women (Autonomous), Vaniyambadi
 
 ---
 
