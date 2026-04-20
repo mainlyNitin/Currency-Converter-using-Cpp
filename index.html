@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Currency Converter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="glow glow-1" aria-hidden="true"></div>
+    <div class="glow glow-2" aria-hidden="true"></div>
+
+    <main class="shell">
+      <header class="hero">
+        <p class="eyebrow">Live mid-market rates</p>
+        <h1>Currency Converter</h1>
+        <p class="lede">
+          Convert instantly with clear results, keyboard-friendly controls, and
+          data from the European Central Bank via Frankfurter.
+        </p>
+      </header>
+
+      <section class="card" aria-labelledby="converter-title">
+        <h2 id="converter-title" class="sr-only">Conversion form</h2>
+
+        <form id="converter-form" novalidate>
+          <div class="field">
+            <label for="amount">Amount</label>
+            <div class="amount-wrap">
+              <input
+                id="amount"
+                name="amount"
+                type="text"
+                inputmode="decimal"
+                autocomplete="off"
+                placeholder="1,000.00"
+                value="100"
+              />
+              <span class="amount-hint" id="amount-hint" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="row-currencies">
+            <div class="field grow">
+              <label for="from">From</label>
+              <select id="from" name="from"></select>
+            </div>
+
+            <button
+              type="button"
+              class="swap"
+              id="swap"
+              aria-label="Swap currencies"
+              title="Swap currencies"
+            >
+              <span class="swap-icon" aria-hidden="true"></span>
+            </button>
+
+            <div class="field grow">
+              <label for="to">To</label>
+              <select id="to" name="to"></select>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button type="submit" class="btn primary" id="convert">
+              <span class="btn-label">Convert</span>
+              <span class="btn-spinner" aria-hidden="true"></span>
+            </button>
+          </div>
+        </form>
+
+        <div class="result" id="result" role="status" aria-live="polite">
+          <div class="result-inner" id="result-inner">
+            <p class="result-placeholder">
+              Enter an amount and press <kbd>Enter</kbd> or choose
+              <strong>Convert</strong>.
+            </p>
+          </div>
+        </div>
+
+        <footer class="meta">
+          <p class="meta-line" id="meta-line"></p>
+          <p class="disclaimer">
+            Rates are indicative. For financial decisions, confirm with your bank
+            or payment provider.
+          </p>
+        </footer>
+      </section>
+    </main>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
